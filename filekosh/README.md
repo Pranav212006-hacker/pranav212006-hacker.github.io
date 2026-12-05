@@ -1,5 +1,7 @@
 # FileKosh
 
+**🔗 Live: [pranav212006-hacker.github.io/filekosh](https://pranav212006-hacker.github.io/filekosh/)**
+
 **Private file tools that never upload your files.** Convert, compress, edit and sign PDFs and images right in the browser, on a phone or a computer.
 
 Most online converters upload your documents to their servers. FileKosh does every step on your own device, using JavaScript and WebAssembly. There is no backend, no account, no tracking and no watermark.
@@ -23,6 +25,12 @@ Most online converters upload your documents to their servers. FileKosh does eve
 - Every file is processed in the browser tab. Nothing is sent to any server.
 - All libraries, fonts and the OCR language models are bundled in this repository. The site makes **no requests to other domains**.
 - After the first visit it works offline, and it can be installed as an app (PWA).
+
+## Android app
+
+Download **[FileKosh.apk](https://github.com/Pranav212006-hacker/filekosh/releases/latest/download/FileKosh.apk)** and open it on your phone to install (allow "Install unknown apps" for your browser or file manager when asked).
+
+The app bundles the whole site inside the APK and has **no internet permission**. Saved files go to `Downloads/FileKosh`. It's built automatically by GitHub Actions (`.github/workflows/android.yml`) on every push; the Android source is in [`android/`](android).
 
 ## Run it locally
 
@@ -51,6 +59,7 @@ js/tools/registry.js  List of tools (add a tool here)
 js/tools/*.js         One module per tool, each exports render(container, opts)
 js/lib/               Shared helpers: ui, pdf, image, cropper, signature, icons
 vendor/               Bundled open-source libraries (see vendor/licenses)
+android/              Android app (WebView wrapper, no internet permission)
 sw.js                 Offline support
 scripts/update-sw.py  Regenerates the offline file list; run after changing files
 ```
