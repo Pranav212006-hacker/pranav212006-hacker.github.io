@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pranav212006-hacker.github.io/filekosh/sitemap.xml
